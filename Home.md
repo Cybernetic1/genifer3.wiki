@@ -20,12 +20,14 @@ The program consists of several steps:
 Of special note is that at the tape position under focus, the positions before and after the focus is also given some weights < 1.  The focused items will be "manifested" into Working Memory with varying intensities.
 
 For pattern recognition, we have rules such as
+
      "char-A char-B --> word-C"
+
 so that multiple-character words can be recognized.  When a word is recognized, it will **inhibit** the same word being recognized again when the focus shifts.
 
 Such mechanisms allow the program to be made up of very short instructions.
 
-## The final program is:
+## The final program:
 
 0. Focus
 1. CantoneseWord
