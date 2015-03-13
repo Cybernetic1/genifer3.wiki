@@ -7,6 +7,7 @@
 A sample program that scans a string of Chinese text and transliterates some words into Cantonese.
 
 The program consists of several steps:
+
 0. Initially, the input string is stored on the In-Tape
 1. Scan the string of Chinese characters
 2. Recognize the word under focus (sometimes a word can have 2+ characters)
@@ -24,7 +25,8 @@ so that multiple-character words can be recognized.  When a word is recognized, 
 
 Such mechanisms allow the program to be made up of very short instructions.
 
-The final program is:
+## The final program is:
+
 0. Focus
 1. CantoneseWord
 2. Extract Word
